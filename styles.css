@@ -1,0 +1,66 @@
+.wa-highlight {
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s ease;
+  border-radius: 2px;
+}
+
+.wa-highlight:hover {
+  filter: brightness(0.9);
+  border-bottom: 2px solid #333;
+}
+
+#wa-tooltip {
+  position: absolute;
+  z-index: 99999;
+  background: white;
+  border: 1px solid #ccc;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  padding: 10px;
+  border-radius: 5px;
+  font-family: sans-serif;
+  font-size: 14px;
+  width: 250px;
+  display: none; 
+}
+
+#wa-tooltip textarea {
+  width: 100%;
+  height: 60px;
+  margin-bottom: 8px;
+  border: 1px solid #ddd;
+  padding: 5px;
+  box-sizing: border-box;
+}
+
+#wa-tooltip .wa-btn-group {
+  display: flex;
+  justify-content: space-between;
+}
+
+.wa-color-btn {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.wa-save-btn {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+.wa-delete-btn {
+  background-color: #f44336;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 3px;
+}
